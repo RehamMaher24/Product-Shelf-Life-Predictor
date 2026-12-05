@@ -1,0 +1,6 @@
+model,cv_r2,test_mae,test_rmse,test_r2,within_2_days_%
+Ridge,0.916,0.777,1.01,0.926,94.0
+Linear Regression,0.916,0.783,1.018,0.925,94.0
+Gradient Boosting,0.885,0.872,1.091,0.914,93.0
+XGBoost,0.884,0.868,1.111,0.911,93.0
+Random Forest,0.865,0.861,1.122,0.909,91.0
